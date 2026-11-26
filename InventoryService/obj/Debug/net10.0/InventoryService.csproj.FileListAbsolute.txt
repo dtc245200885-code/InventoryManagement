@@ -1,0 +1,13 @@
+C:\Users\Admin\InventoryManagement\InventoryService\bin\Debug\net10.0\InventoryService.exe
+C:\Users\Admin\InventoryManagement\InventoryService\bin\Debug\net10.0\InventoryService.dll
+C:\Users\Admin\InventoryManagement\InventoryService\bin\Debug\net10.0\Google.Protobuf.dll
+C:\Users\Admin\InventoryManagement\InventoryService\bin\Debug\net10.0\Grpc.AspNetCore.Server.dll
+C:\Users\Admin\InventoryManagement\InventoryService\bin\Debug\net10.0\Grpc.Core.Api.dll
+C:\Users\Admin\InventoryManagement\InventoryService\bin\Debug\net10.0\Grpc.Net.Common.dll
+C:\Users\Admin\InventoryManagement\InventoryService\obj\Debug\net10.0\InventoryService.csproj.AssemblyReference.cache
+C:\Users\Admin\InventoryManagement\InventoryService\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\Admin\InventoryManagement\InventoryService\obj\Debug\net10.0\InventoryService.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\InventoryManagement\InventoryService\obj\Debug\net10.0\InventoryService.AssemblyInfoInputs.cache
+C:\Users\Admin\InventoryManagement\InventoryService\obj\Debug\net10.0\InventoryService.AssemblyInfo.cs
+C:\Users\Admin\InventoryManagement\InventoryService\obj\Debug\net10.0\InventoryService.csproj.CoreCompileInputs.cache
+C:\Users\Admin\InventoryManagement\InventoryService\obj\Debug\net10.0\InventoryService.MvcApplicationPartsAssemblyInfo.cache
